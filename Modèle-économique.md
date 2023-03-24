@@ -7,7 +7,7 @@ C'est la seule façon d'émettre des tokens MPL. Chaque MPL est alors backé par
 ![image](https://user-images.githubusercontent.com/96847276/227643361-a3d3aa4a-68dd-4066-821a-51baa3643990.png)
 
 2. Pendant la partie
-Le joueur va pouvoir construire des maison en burnant des tokens.
+Le joueur va pouvoir construire des maisons en burnant des tokens.
 Il va aussi transférer de ses jetons aux autres joueurs, quand il va payer des loyers.
 ![image](https://user-images.githubusercontent.com/96847276/227643944-4c2e531d-8ee9-402e-b1d5-942c629ad6c8.png)
 
