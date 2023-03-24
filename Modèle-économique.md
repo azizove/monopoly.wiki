@@ -16,6 +16,7 @@ Quand il ne reste plus qu'un joueur en jeu, la partie s'arrète. Le gagnant term
 Il peut les échanger à taux fixe contre une partie de l'ETH retenue dans le contrat swap.
 Comme une partie de MPL a été burn, le gagnant possède moins de jetons que la somme des jetons achetés par les joueurs pour participer à la partie.
 Ce modèle économique est donc conservatif : la balance ETH du contrat swap sera, par design, toujours positive.
+![image](https://user-images.githubusercontent.com/96847276/227646098-0646912d-4f47-4c71-93f0-a88f8ae0ad9d.png)
 
 4. Pistes futures
 Nous avons donc un contrat qui accumule de l'ETH avec l'utilisation du jeu. Nous pourrons faire en sorte de stake ces ETH dans un validateur,
