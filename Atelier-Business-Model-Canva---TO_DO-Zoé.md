@@ -1,1 +1,11 @@
-Enregistrement : https://drive.google.com/file/d/14LMO0ZbXAsiPR3ov0cNUEbXNerOrV9X-/view
+Business Model Generator Session Link : https://drive.google.com/file/d/14LMO0ZbXAsiPR3ov0cNUEbXNerOrV9X-/view
+
+Miro Dashboard: [https://miro.com/app/board/uXjVMbWmOcU=/#tpicker-content](https://miro.com/app/board/uXjVMbWmOcU=/#tpicker-content)
+
+- [ ]  Can it be a viable business?
+- [ ]  What is the impact?
+- [ ]  What is the revenue model?
+- [ ]  What is the market size?
+- [ ]  Who are the users?
+- [ ]  What differentiates this project from the competition, what is the secret sauce that will make this protocol/idea a success, long-term?
+- [ ]  (is there growth potential beyond the initial idea)?
