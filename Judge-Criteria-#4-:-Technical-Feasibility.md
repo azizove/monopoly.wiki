@@ -1,0 +1,3 @@
+- [ ]  Is this project technically feasible?
+- [ ]  What existing work are you able to leverage to bring this product to reality (DeFi composable building blocks, open source code, libraries, SDKs, developer tools, licensed software, etc.)?
+- [ ]  What considerations have been made with regards to security (from a code and management standpoint)?
