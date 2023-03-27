@@ -1,6 +1,4 @@
-Business Model Generator Session Link : https://drive.google.com/file/d/14LMO0ZbXAsiPR3ov0cNUEbXNerOrV9X-/view
-
-Miro Dashboard: [https://miro.com/app/board/uXjVMbWmOcU=/#tpicker-content](https://miro.com/app/board/uXjVMbWmOcU=/#tpicker-content)
+Judge Criteria #5 : Business Potential/Real Life Impact
 
 - [ ]  Can it be a viable business?
 - [ ]  What is the impact?
@@ -9,3 +7,8 @@ Miro Dashboard: [https://miro.com/app/board/uXjVMbWmOcU=/#tpicker-content](https
 - [ ]  Who are the users?
 - [ ]  What differentiates this project from the competition, what is the secret sauce that will make this protocol/idea a success, long-term?
 - [ ]  (is there growth potential beyond the initial idea)?
+
+Business Model Generator Session Link : https://drive.google.com/file/d/14LMO0ZbXAsiPR3ov0cNUEbXNerOrV9X-/view
+
+Miro Dashboard: [https://miro.com/app/board/uXjVMbWmOcU=/#tpicker-content](https://miro.com/app/board/uXjVMbWmOcU=/#tpicker-content)
+
