@@ -7,3 +7,7 @@ Decentralized monopoly has several advantages over traditional Monopoly. One of 
 Another advantage of decentralized monopoly is that it allows for new forms of gameplay and new game mechanics. For example, players could create their own custom rules or game modes using smart contracts, or could incorporate other blockchain-based technologies, such as non-fungible tokens (NFTs) or decentralized finance (DeFi) protocols.
 
 Overall, decentralized monopoly is an innovative and exciting way to play Monopoly that combines the traditional gameplay with the benefits of blockchain technology.
+
+Judge Criteria #1 : Concept / Idea
+- [ ]  How innovative is the idea?
+- [ ]  Assess the concept, degree of innovation, potential impact, and its application to the future needs of the blockchain ecosystem.
