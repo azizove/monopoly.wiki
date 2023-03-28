@@ -1,6 +1,25 @@
+# Judge Criteria #1 : Concept & Idea 
+- [ ]  How innovative is the idea? Assess the concept, degree of innovation, potential impact, and its application to the future needs of the blockchain ecosystem.
+- [ ]  Is the concept/idea original? Assess the degree of innovation (is it novel?), and the potential impact it could have in the present day and in the future. 
+- [ ]  Are you disrupting an industry?
+
+Key Criteria :
+- Innovativeness
+- Originality
+- Disruption potential
+
 # Judge Criteria #2 : Product
 - [ ]  Product: Did the demo work?
 - [ ]  Degree of completeness (concept vs. working product).
+- [ ]  To what degree has the product been developed? 
+- [ ]  Has the project moved from concept to MVP. 
+- [ ]  How many features discussed in the concept paper/documents are executable in the MVP? 
+
+Key Criteria:
+- Working demo
+- Impression of demo
+- User experience
+- Description of features (existing and future)
 
 # Judge Criteria #3 : Technical Implementation
 - [ ]  What work has been made on the frontend and backend?
@@ -10,10 +29,21 @@
 - [ ]  How many Lines of code?
 - [ ]  General assessment of Github repo and degree of executability.
 
+Key Criteria:
+- Organization of code
+- How much development work did you commit
+- What accelerators and libraries did you use (or identify for future use)
+
 # Judge Criteria #4 : Technical Feasibility
 - [ ]  Is this project technically feasible?
+- [ ]  Do you have a proper understanding of the resources and associated costs required to fully deliver on the vision?
 - [ ]  What existing work are you able to leverage to bring this product to reality (DeFi composable building blocks, open source code, libraries, SDKs, developer tools, licensed software, etc.)?
 - [ ]  What considerations have been made with regards to security (from a code and management standpoint)?
+
+Key Criteria:
+- Does the scope seem reasonable?
+- What architecture considerations have been made to accelerate development/delivery?
+- Security considerations
 
 # Judge Criteria #5 : Business Potential/Real Life Impact
 
@@ -50,7 +80,7 @@ We also have end user who ends up experienceing our product on Test.net. They wa
 
 We deliver value to our customer by bringing them Newness, new Design, a new business model, Accessibility, Education, Risk, Equity, Adrenalines, Non gender defined. This is not about us making profit but for the users to gain and become part of the game changer. It increase social credibility in the web3 but at a same time can be a guilty pleasure. It can be a Pain relievers like fear of exclusion and social shame for anyone who's looking for acceptance as who they are. 
 
-### 7. Is there growth potential beyond the initial idea?
+### 7. What is the roadmap : Is there growth potential beyond the initial idea?
 
 Sure, the goal is to create a community aroud it and allow anyone to be part of the creation. Open community with a Discord community, a self-service approche. Short or Long termn relationship with our DAO and NFT target in time. We need co-creator, autonomous to bring that product to a higher stand. 
 In addition, it would generate a return (around 5% APR on Ethereum), which could be redistributed to the community. For example, it would be possible to:
@@ -59,7 +89,16 @@ To continue Mint new MPL tokens against these ETH, to distribute them to the com
 Offer winners an NFT, which they could stake on a dedicated UI. They would receive a staking return from their NFT, in ETH.
 Transfer a percentage to pay the team, the management fees.
 In the philosophy of the blockchain, to set up a DAO which, by community vote, could decide the best allocation for the ETH accumulated by the contract. The NFTs mentioned above could play the role of governance token and granted voting power.
+
+
 A mixture of these different solutions.
+
+Key Criteria:
+- Viablility of business model
+- Lucrative market (or correct identification of sticky niche market)
+- Defencibility (long-term viability) of the idea
+- Understanding of market and commetitors
+- Does the development cost make sense based on the potential value of the project?
 
 Miro Dashboard: [https://miro.com/app/board/uXjVMbWmOcU=/#tpicker-content](https://miro.com/app/board/uXjVMbWmOcU=/#tpicker-content)
 
@@ -68,5 +107,11 @@ Miro Dashboard: [https://miro.com/app/board/uXjVMbWmOcU=/#tpicker-content](https
 
 - [ ]  How they told their story?
 - [ ]  Is the presentation clear and concise?
-- [ ]  Were you able to understand the idea? Where there any unanswered questions or gaps in the story?
+- [ ]  Were you able to understand the idea? 
+- [ ]  Where there any unanswered questions or gaps in the story?
 
+Key Criteria:
+- Compelling story
+- Easy to understand idea
+- Ability to answer questions
+- Crispness and "wow factor"
