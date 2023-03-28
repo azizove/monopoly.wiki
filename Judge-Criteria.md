@@ -47,7 +47,8 @@ Key Criteria:
 
 # Judge Criteria #5 : Business Potential/Real Life Impact
 
-### 1. Can it be a viable business? 
+
+### 1. Can it be a viable business?
 
 Yes, our business model approach has been created to be scalable. The population will always seeking for advertisment, money and risk.
 We have a contract that accumulates ETH with the use of the game. We can arrange to stake these ETH in a validator, in order to participate in the decentralization and security of the blockchain.
