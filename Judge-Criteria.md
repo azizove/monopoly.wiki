@@ -1,3 +1,15 @@
+# Judge Criteria #2 : Product
+- [ ]  Product: Did the demo work?
+- [ ]  Degree of completeness (concept vs. working product).
+
+# Judge Criteria #3 : Technical Implementation
+- [ ]  What work has been made on the frontend and backend?
+- [ ]  What percentage of the code is original?
+- [ ]  What is the purpose of the existing codebase?
+- [ ]  How many commits?
+- [ ]  How many Lines of code?
+- [ ]  General assessment of Github repo and degree of executability.
+
 # Judge Criteria #4 : Technical Feasibility
 - [ ]  Is this project technically feasible?
 - [ ]  What existing work are you able to leverage to bring this product to reality (DeFi composable building blocks, open source code, libraries, SDKs, developer tools, licensed software, etc.)?
@@ -49,9 +61,12 @@ Transfer a percentage to pay the team, the management fees.
 In the philosophy of the blockchain, to set up a DAO which, by community vote, could decide the best allocation for the ETH accumulated by the contract. The NFTs mentioned above could play the role of governance token and granted voting power.
 A mixture of these different solutions.
 
-Google Doc Draft : https://docs.google.com/document/d/1zyFqHagAvn4RLiR9NNAVLV6qrbmZypM_XFjGcwcJWVc/edit
-
-Business Model Generator Session Link : https://drive.google.com/file/d/14LMO0ZbXAsiPR3ov0cNUEbXNerOrV9X-/view
-
 Miro Dashboard: [https://miro.com/app/board/uXjVMbWmOcU=/#tpicker-content](https://miro.com/app/board/uXjVMbWmOcU=/#tpicker-content)
+
+
+# Judge Criteria #6 : Overall Impression
+
+- [ ]  How they told their story?
+- [ ]  Is the presentation clear and concise?
+- [ ]  Were you able to understand the idea? Where there any unanswered questions or gaps in the story?
 
