@@ -50,49 +50,44 @@ Key Criteria:
 
 ### 1. Can it be a viable business?
 
-Yes, our business model approach has been created to be scalable. The population will always seeking for advertisment, money and risk.
-We have a contract that accumulates ETH with the use of the game. We can arrange to stake these ETH in a validator, in order to participate in the decentralization and security of the blockchain.
+Yes, our business model approach has been created to be viable and scalable. The population will always seek for entertainment, money and risk.
+Our smart contract cumulates ETH while gaming. We stake these ETH in a validator, in order to participate in the decentralization and security of the blockchain.
 
 ### 2. What is the impact?
 
-The purpose of our product it is to educate a diversify population about the web3 technology. We are proposing a product for 10 to 99 year's old no gender defined to play. Two product : one free on test.net to improve the young generation on financial literacy while playing a game. 
-Our premium product, you need to excange your ETH to buy our tokens to play. It provides advertising game for everyone 
+The purpose of our product is to educate a diversify population about the web3 technology. By diversify I mean : grand'ma with grand'pa playing with a 11 years old budy and a financial woman with a transgender around 45 year old. We are proposing a product for 10 to 99 year's old. We want to bring a inclusive culture. 
+Two products
+1. Free on test.net to improve the young generation on financial literacy while playing a game
+2. Premium product : To play, you need to exchange your ETH to buy our tokens
 
 ### 3. What is the revenue model?
 
 To participate in a game, a player must have a wallet with the minimum amount of MPL tokens. He can obtain it via a dedicated contract, at a fixed rate, against ETH. This is the only way to issue MPL tokens. Each MPL is then backed by a fixed amount of ETH.
 
-The player will be able to build houses by burning tokens. He will also transfer his tokens to other players, when he goes to pay rents.
-
 When there is only one player left, the game ends. The winner ends up with a positive MPL balance. He can exchange them at a fixed rate against a part of the ETH retained in the swap contract. As a game of MPL has been burned, the winner has fewer chips than the sum of the chips purchased by the players to participate in the game. This economic model is therefore conservative: the ETH balance of the swap contract will, by design, always be positive.
 
 ### 4. What is the market size?
 
-Is it a niche market ? I would say no, but you probably need to know how the web3 works of wiling to learn about it. The market in indifinite, you only need to have eternet connexion from all around the world. 
+International market, no border. The market target probably know a litlle bit about the web3 or wiling to learn about it. The market in indifinite, you only need to have eternet connexion from all around the world. 
 
 ### 5. Who are the users?
 
-Our customers like risk reward, they have a MetaMask, probably aged between 25 and 35. They have a financial interest to win and no fear of losing money. 
-We want to see more of the LGBTQI2+ community. 
+Our customers like risk reward, they have a MetaMask, probably aged between 25 and 35. They have a financial interest to win and no fear of losing money. Additionaly, we would like to see more of the LGBTQI2+ community. 
 
 We also have end user who ends up experienceing our product on Test.net. They want to get educated about financial portfolio management.
 
 ### 6. What differentiates this project from the competition, what is the secret sauce that will make this protocol/idea a success, long-term?
 
-We deliver value to our customer by bringing them Newness, new Design, a new business model, Accessibility, Education, Risk, Equity, Adrenalines, Non gender defined. This is not about us making profit but for the users to gain and become part of the game changer. It increase social credibility in the web3 but at a same time can be a guilty pleasure. It can be a Pain relievers like fear of exclusion and social shame for anyone who's looking for acceptance as who they are. 
+We deliver value to our customer by bringing them newness, a new design, a new business model, accessibility, education, risk, equity, adrenalines and no gender defined. This is not about us making profit but for the users to gain and become part of the game creator. It increase social credibility in the web3 but at a same time can be a guilty pleasure. It can be a Pain relievers like fear of exclusion and social shame for anyone who's looking for acceptance as who they are. 
 
 ### 7. What is the roadmap : Is there growth potential beyond the initial idea?
 
-Sure, the goal is to create a community aroud it and allow anyone to be part of the creation. Open community with a Discord community, a self-service approche. Short or Long termn relationship with our DAO and NFT target in time. We need co-creator, autonomous to bring that product to a higher stand. 
-In addition, it would generate a return (around 5% APR on Ethereum), which could be redistributed to the community. For example, it would be possible to:
+Sure, the goal is to create a community aroud the web3 game and allow anyone to be part of the creation. Open community with a Discord and a self-service approche. We need short or long termn customer relationship. Our strategy is to offer DAO and NFT in the future. We need autonomous co-creator to bring that product to a higher stand. In addition, it would generate a return (around 5% APR on Ethereum), which could be redistributed to the community. For example, it would be possible to:
 
 To continue Mint new MPL tokens against these ETH, to distribute them to the community, in the form of MPL staking returns, or marketing operations
 Offer winners an NFT, which they could stake on a dedicated UI. They would receive a staking return from their NFT, in ETH.
-Transfer a percentage to pay the team, the management fees.
-In the philosophy of the blockchain, to set up a DAO which, by community vote, could decide the best allocation for the ETH accumulated by the contract. The NFTs mentioned above could play the role of governance token and granted voting power.
-
-
-A mixture of these different solutions.
+Transfer a percentage to pay the team, the management fees. In the philosophy of the blockchain, to set up a DAO which, by community vote, could decide the best allocation for the ETH accumulated by the contract. The NFTs mentioned above could play the role of governance token and granted voting power.
+Or a mixture of these different solutions.
 
 Key Criteria:
 - Viablility of business model
