@@ -68,11 +68,11 @@ When there is only one player left, the game ends. The winner ends up with a pos
 
 ### 4. What is the market size?
 
-International market, no border. The market target probably know a litlle bit about the web3 or wiling to learn about it. The market in indifinite, you only need to have eternet connexion from all around the world. 
+International market, no border. The market segment knows a little bit about the web3 or is wiling to learn about it. The market in indifinite, you only need to have eternet connexion from all around the world. 
 
 ### 5. Who are the users?
 
-Our customers like risk reward, they have a MetaMask, probably aged between 25 and 35. They have a financial interest to win and no fear of losing money. Additionaly, we would like to see more of the LGBTQI2+ community. 
+Our customers like risk & reward. They have a MetaMask and probably aged between 25 and 35. They have a financial interest to win and no fear of losing money. Additionaly, we would like to see more of the LGBTQI2+ community. 
 
 We also have end user who ends up experienceing our product on Test.net. They want to get educated about financial portfolio management.
 
