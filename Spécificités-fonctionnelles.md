@@ -35,7 +35,7 @@ Le joueur transforme ses maisons en hotel
 ## Fonctions
 ### mintTokens()
 PHASE DE TEST Donne des jetons au joueur qui se connecte
-## burnAll()
+### burnAll()
 PHASE DE TEST Détruit les jetons de tous les joueurs a la fin de la partie
 
 ## A faire :
