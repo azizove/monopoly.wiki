@@ -68,7 +68,7 @@ When there is only one player left, the game ends. The winner ends up with a pos
 
 ### 4. What is the market size?
 
-International market, no border. The market segment knows a little bit about the web3 or is wiling to learn about it. The market in indifinite, you only need to have eternet connexion from all around the world. 
+International market, no border. The market segment knows a little bit about the web3 or is willing to learn about it. The market in indifinite, you only need to have internet connexion from all around the world. 
 
 ### 5. Who are the users?
 
@@ -84,10 +84,10 @@ We deliver value to our customer by bringing them newness, a new design, a new b
 
 Sure, the goal is to create a community aroud the web3 game and allow anyone to be part of the creation. Open community with a Discord and a self-service approche. We need short or long termn customer relationship. Our strategy is to offer DAO and NFT in the future. We need autonomous co-creator to bring that product to a higher stand. In addition, it would generate a return (around 5% APR on Ethereum), which could be redistributed to the community. For example, it would be possible to:
 
-To continue Mint new MPL tokens against these ETH, to distribute them to the community, in the form of MPL staking returns, or marketing operations
+- To continue Mint new MPL tokens against these ETH, to distribute them to the community, in the form of MPL staking returns, or marketing operations
 Offer winners an NFT, which they could stake on a dedicated UI. They would receive a staking return from their NFT, in ETH.
-Transfer a percentage to pay the team, the management fees. In the philosophy of the blockchain, to set up a DAO which, by community vote, could decide the best allocation for the ETH accumulated by the contract. The NFTs mentioned above could play the role of governance token and granted voting power.
-Or a mixture of these different solutions.
+- Transfer a percentage to pay the team, the management fees. In the philosophy of the blockchain, to set up a DAO which, by community vote, could decide the best allocation for the ETH accumulated by the contract. The NFTs mentioned above could play the role of governance token and granted voting power.
+- Or a mixture of these different solutions.
 
 Key Criteria:
 - Viablility of business model
