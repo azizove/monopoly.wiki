@@ -64,7 +64,7 @@ Two products
 
 To participate in a game, a player must have a wallet with the minimum amount of MPL tokens. He can obtain it via a dedicated contract, at a fixed rate, against ETH. This is the only way to issue MPL tokens. Each MPL is then backed by a fixed amount of ETH.
 
-When there is only one player left, the game ends. The winner ends up with a positive MPL balance. He can exchange them at a fixed rate against a part of the ETH retained in the swap contract. As a game of MPL has been burned, the winner has fewer chips than the sum of the chips purchased by the players to participate in the game. This economic model is therefore conservative: the ETH balance of the swap contract will, by design, always be positive.
+When there is only one player left, the game ends. The winner ends up with a positive MPL balance. He can exchange them at a fixed rate against a part of the ETH retained in the swap contract. As a game of MPL has been burned, the winner has fewer chips than the sum of the chips purchased by the players to participate in the game. This economic model is therefore conservative: the ETH balance of the swap contract will be, by design, always be positive.
 
 ### 4. What is the market size?
 
