@@ -1,3 +1,10 @@
+# Rencontre Atelier Roadmap ETH Toronto MoneyPoly
+
+31 mars 2023
+Lien google meet : https://drive.google.com/file/d/1H5zDHkrbjDeX2YrcPKz75gbs4HfRaerX/view
+Lien du Figma :  https://www.figma.com/file/zGSBlALcslEUOEKNt6kNb7/Roadmap-moneypoly-ETH-Toronto?node-id=0-1&t=dIHvTdF6bNn1PcEE-0
+
+
 # Rencontre Business model Canva
 
 24 mars 2023
