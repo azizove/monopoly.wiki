@@ -6,7 +6,14 @@ Avoir un board visuel, connecté avec les smarts contract qui fonctionnent (une 
 * Faire les détails du smart contract à terminer 
 * La roadmap 
 * Finir les Spikes : back-end, 
-* On connait les coûts en gas de notre structure de V00 en test.net 
+* On connait les coûts en gas de notre structure de V00 en test.net - risqué 
+
+
+# Sprint 2 
+
+Objectif : À ÉCRIRE 
+
+* À VOIR : On connait les coûts en gas de notre structure de V00 en test.net 
 
 
 
