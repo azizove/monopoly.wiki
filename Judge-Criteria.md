@@ -78,7 +78,7 @@ We also have end user who ends up experienceing our product on Test.net. They wa
 
 ### 6. What differentiates this project from the competition, what is the secret sauce that will make this protocol/idea a success, long-term?
 
-We deliver value to our customer by bringing them newness, a new design, a new business model, accessibility, education, risk, equity, adrenalines and no gender defined. This is not about us making profit but for the users to gain and become part of the game creator. It increase social credibility in the web3 but at a same time can be a guilty pleasure. It can be a Pain relievers like fear of exclusion and social shame for anyone who's looking for acceptance as who they are. 
+We deliver value to our customer by bringing them newness, a new design, a new business model, accessibility, education, risk, equity, adrenalines and no gender defined. This is not about us making profit but for the users to gain and become part of the game creator. It increase social credibility in the web3 but at a same time can be a guilty pleasure. In other words, we participate in the security and decentralization of Ethereum by staking Eth, which is a totally innovative model to our knowledge. Unlike other projects that seek personal enrichment, we want to participate directly in the good health of the blockchain.
 
 ### 7. What is the roadmap : Is there growth potential beyond the initial idea?
 
