@@ -1,4 +1,4 @@
-# Sprint 2 
+# Sprint 1 
 27 mars 2023 au 11 avril 2023
 
 Avoir un board visuel, connecté avec les smarts contract qui fonctionnent (une V00 solide et utilisable) 
