@@ -82,7 +82,7 @@ We deliver value to our customer by bringing them newness, a new design, a new b
 
 ### 7. What is the roadmap : Is there growth potential beyond the initial idea?
 
-Sure, the goal is to create a community aroud the web3 game and allow anyone to be part of the creation. Open community with a Discord and a self-service approche. We need short or long term customer relationship. Our strategy is to offer DAO and NFT in the future. We need autonomous co-creator to bring that product to a higher stand. In addition, it would generate a return (around 5% APR on Ethereum), which could be redistributed to the community. For example, it would be possible to:
+Sure, the goal is to create a community around the web3 game and allow anyone to be part of the creation. Open community with a Discord and a self-service approche. We need short or long term customer relationship. Our strategy is to offer DAO and NFT in the future. We need autonomous co-creator to bring that product to a higher stand. In addition, it would generate a return (around 5% APR on Ethereum), which could be redistributed to the community. For example, it would be possible to:
 
 - To continue Mint new MPL tokens against these ETH, to distribute them to the community, in the form of MPL staking returns, or marketing operations
 Offer winners an NFT, which they could stake on a dedicated UI. They would receive a staking return from their NFT, in ETH.
