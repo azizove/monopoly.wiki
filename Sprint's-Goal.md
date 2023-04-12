@@ -13,7 +13,6 @@ Avoir un board visuel, connecté avec les smarts contract qui fonctionnent (une 
 
 Objectif : À ÉCRIRE 
 
-* À VOIR : On connait les coûts en gas de notre structure de V00 en test.net 
 - présentation visuel du paiement du loyer 
 - présentation visuel de la construction d'une maison 
 - lancement du Dés 
