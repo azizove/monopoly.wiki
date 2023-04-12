@@ -3,10 +3,10 @@
 
 Avoir un board visuel, connecté avec les smarts contract qui fonctionnent (une V00 solide et utilisable) : OBJECTIF RÉUSSI
 
-* Faire les détails du smart contract à terminer 
-* La roadmap 
-* Finir les Spikes : back-end, 
-* On connait les coûts en gas de notre structure de V00 en test.net - risqué 
+* Faire les détails du smart contract à terminer - Done
+* La roadmap - Done
+* Finir les Spikes : back-end, - Done
+* On connait les coûts en gas de notre structure de V00 en test.net - **risqué **
 
 
 # Sprint 2 
@@ -14,6 +14,10 @@ Avoir un board visuel, connecté avec les smarts contract qui fonctionnent (une 
 Objectif : À ÉCRIRE 
 
 * À VOIR : On connait les coûts en gas de notre structure de V00 en test.net 
+- présentation visuel du paiement du loyer 
+- présentation visuel de la construction d'une maison 
+- lancement du Dés 
+- On connait les coûts en gas de notre structure de V00 en test.net ; regarder sur Waffle 
 
 
 
