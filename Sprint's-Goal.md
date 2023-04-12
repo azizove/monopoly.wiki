@@ -1,7 +1,7 @@
 # Sprint 1 
 27 mars 2023 au 11 avril 2023
 
-Avoir un board visuel, connecté avec les smarts contract qui fonctionnent (une V00 solide et utilisable) 
+Avoir un board visuel, connecté avec les smarts contract qui fonctionnent (une V00 solide et utilisable) : OBJECTIF RÉUSSI
 
 * Faire les détails du smart contract à terminer 
 * La roadmap 
