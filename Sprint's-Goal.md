@@ -10,13 +10,13 @@ Avoir un board visuel, connecté avec les smarts contract qui fonctionnent (une 
 
 
 # Sprint 2 
+13 avril 2023 au 27 avril 2023
 
-Objectif : À ÉCRIRE 
+Objectif : Le joueur X peut lancer les dees, et vois son ‘’pion’’ se déplacer dans le board 
 
-- présentation visuel du paiement du loyer 
-- présentation visuel de la construction d'une maison 
 - lancement du Dés 
 - On connait les coûts en gas de notre structure de V00 en test.net ; regarder sur Waffle 
 
-
-
+# Sprint 3
+- présentation visuel du paiement du loyer 
+- présentation visuel de la construction d'une maison 
