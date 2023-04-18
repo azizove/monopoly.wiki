@@ -16,6 +16,7 @@ Objectif : Le joueur X peut lancer les dees, et vois son ‘’pion’’ se dé
 
 - lancement du Dés 
 - On connait les coûts en gas de notre structure de V00 en test.net ; regarder sur Waffle 
+- On a notre architecture pour la fin de la partie 
 
 # Sprint 3
 - présentation visuel du paiement du loyer 
