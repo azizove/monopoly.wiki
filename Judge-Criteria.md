@@ -1,3 +1,7 @@
+# Option 1 Product 
+is a decentralized version of the application. The entire game logic is located in the smart contract Monopoly.sol. The in-game currency is an ERC20 token deployed by the MoneyPoly.sol contract. Each player's action sends a transaction to the contract, which stores the players' positions, houses, the current player's turn, and provides random dice rolls. Only one game can be played simultaneously. It starts when 4 players are connected and assigned a player number. The game stops and resets when there is only one player remaining with a positive balance. 
+
+
 # Judge Criteria #1 : Concept & Idea 
 - [ ]  How innovative is the idea? Assess the concept, degree of innovation, potential impact, and its application to the future needs of the blockchain ecosystem.
 - [ ]  Is the concept/idea original? Assess the degree of innovation (is it novel?), and the potential impact it could have in the present day and in the future. 
