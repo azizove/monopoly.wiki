@@ -1,4 +1,4 @@
-# Option 1 Product 
+# Our Product 
 is a decentralized version of the application. The entire game logic is located in the smart contract Monopoly.sol. The in-game currency is an ERC20 token deployed by the MoneyPoly.sol contract. Each player's action sends a transaction to the contract, which stores the players' positions, houses, the current player's turn, and provides random dice rolls. Only one game can be played simultaneously. It starts when 4 players are connected and assigned a player number. The game stops and resets when there is only one player remaining with a positive balance. 
 
 
@@ -28,29 +28,29 @@ Key Criteria:
 # Judge Criteria #3 : Technical Implementation
 - [ ]  What work has been made on the frontend and backend?
 
-**Option 1 answer** : In terms of the backend, the complete smart contract has been developed from the ground up using Truffle and Ganache. Multiple versions have been created to assess the effectiveness of different architechtures. Additionally, a dashboard has been incorporated to facilitate easier testing of the connection with the frontend. Extensive testing has been conducted on all the functions of the smart contract to ensure smooth data trasnfer to the frontend, with special consideration given to handling edge cases to prevent any possibility of cheating by users. 
+In terms of the backend, the complete smart contract has been developed from the ground up using Truffle and Ganache. Multiple versions have been created to assess the effectiveness of different architechtures. Additionally, a dashboard has been incorporated to facilitate easier testing of the connection with the frontend. Extensive testing has been conducted on all the functions of the smart contract to ensure smooth data trasnfer to the frontend, with special consideration given to handling edge cases to prevent any possibility of cheating by users. 
 
 Regarding the frontend, a gameboard has been forked, adapted and connected to the smart contract. 
 
 - [ ]  What percentage of the code is original?
  
-**Option 1 answer** : About 50%, the entire smart contracts code is original. 
+About 50%, the entire smart contracts code is original. 
 
 - [ ]  What is the purpose of the existing codebase?
 
-**Option 1 answer** : The purpose of this version is to provide users with complete trust in the game logic since it is contained within a smart contract. The goal is to offer players an entertaining experience without the need to trust a server or a team development. The long-term objective is to use the game's revenue for staking and thus promote the security and decentralization of the blockchain. In its final form, this project aims to be autonomous and uncensorable. 
+The purpose of this version is to provide users with complete trust in the game logic since it is contained within a smart contract. The goal is to offer players an entertaining experience without the need to trust a server or a team development. The long-term objective is to use the game's revenue for staking and thus promote the security and decentralization of the blockchain. In its final form, this project aims to be autonomous and uncensorable. 
 
 - [ ]  How many commits?
 
-**Option 1 answer** : 30
+30
 
 - [ ]  How many Lines of code?
 
-**Option 1 answer** : 300 lines for the smart contracts and 300 lines for the front end. 
+300 lines for the smart contracts and 300 lines for the front end. 
 
 - [ ]  General assessment of Github repo and degree of executability.
 
-**Option 1 answer** : The repository uses minimal dependencies, making it highly executable. In an environment configured for React and Truffle, the project can be lauched without needing to install additional dependencies. 
+The repository uses minimal dependencies, making it highly executable. In an environment configured for React and Truffle, the project can be lauched without needing to install additional dependencies. 
 
 Key Criteria:
 - Organization of code
@@ -60,17 +60,17 @@ Key Criteria:
 # Judge Criteria #4 : Technical Feasibility
 - [ ]  Is this project technically feasible?
 
-**Option 1 answer** : Yes, it's basically finished.
+Yes, it's basically finished.
 
 - [ ]  Do you have a proper understanding of the resources and associated costs required to fully deliver on the vision?
 
-**Option 1 answer** : The project requires very few resources to come to fruition. There are deployment costs to consider, as well as expensesa associated with purchasing a domain name. However, these could be avoided by utilizing a decentralized front-end. Since no back-end or server is used in this solution, there are no costs to anticipate in that regard. 
+The project requires very few resources to come to fruition. There are deployment costs to consider, as well as expensesa associated with purchasing a domain name. However, these could be avoided by utilizing a decentralized front-end. Since no back-end or server is used in this solution, there are no costs to anticipate in that regard. 
 
 One potentially costly aspect would be the budget needed for a thorough audit of the contracts. 
 
 - [ ]  What existing work are you able to leverage to bring this product to reality (DeFi composable building blocks, open source code, libraries, SDKs, developer tools, licensed software, etc.)?
 
-**Option 1 answer** : The major challenge that remains for this version is the management of revenue. As mentioned earlier, the idea is to use this revenue for on-chain staking. One possibility is to consider redistributing the staking rewards to users. 
+The major challenge that remains for this version is the management of revenue. As mentioned earlier, the idea is to use this revenue for on-chain staking. One possibility is to consider redistributing the staking rewards to users. 
 
 One option would be to leverage a decentralized liquid staking provider like Lido, where the earned ETH can be converted into stETH. Integration with decentralized exchange APIs such as Uniswap would be necessary in this case. 
 
@@ -78,7 +78,7 @@ Another possibility would be to propose a decentralized version of the front end
 
 - [ ]  What considerations have been made with regards to security (from a code and management standpoint)?
 
-**Option 1 answer** : This version leaves no room for any possibility of cheating. Modifiers are used to control the legitimacy of access to each function, and no arguments or parameters are passed from the front end to the back-end. 
+This version leaves no room for any possibility of cheating. Modifiers are used to control the legitimacy of access to each function, and no arguments or parameters are passed from the front end to the back-end. 
 
 Key Criteria:
 - Does the scope seem reasonable?
@@ -95,7 +95,7 @@ Our smart contract cumulates ETH while gaming. We stake these ETH in a validator
 
 ### 2. What is the impact?
 
-The purpose of our product is to educate a diversify population about the web3 technology. By diversify I mean : grand'ma with grand'pa playing with a 11 years old budy and a financial woman with a transgender around 45 year old. We are proposing a product for 10 to 99 year's old. We want to bring a inclusive culture. 
+The purpose of our product is to educate a diversify population about the web3 technology. We want to bring a inclusive culture. 
 Two products
 1. Free on test.net to improve the young generation on financial literacy while playing a game
 2. Premium product : To play, you need to exchange your ETH to buy our tokens
