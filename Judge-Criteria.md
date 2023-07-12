@@ -3,9 +3,12 @@ is a decentralized version of the application. The entire game logic is located 
 
 
 # Judge Criteria #1 : Concept & Idea 
-- [ ]  How innovative is the idea? Assess the concept, degree of innovation, potential impact, and its application to the future needs of the blockchain ecosystem.
-- [ ]  Is the concept/idea original? Assess the degree of innovation (is it novel?), and the potential impact it could have in the present day and in the future. 
-- [ ]  Are you disrupting an industry?
+
+### 1. How innovative is the idea? Assess the concept, degree of innovation, potential impact, and its application to the future needs of the blockchain ecosystem.
+
+### 2. Is the concept/idea original? Assess the degree of innovation (is it novel?), and the potential impact it could have in the present day and in the future. 
+
+### 3. Are you disrupting an industry?
 
 Key Criteria :
 - Innovativeness
@@ -26,29 +29,30 @@ Key Criteria:
 - Description of features (existing and future)
 
 # Judge Criteria #3 : Technical Implementation
-- [ ]  What work has been made on the frontend and backend?
+
+### 1. What work has been made on the frontend and backend?
 
 In terms of the backend, the complete smart contract has been developed from the ground up using Truffle and Ganache. Multiple versions have been created to assess the effectiveness of different architechtures. Additionally, a dashboard has been incorporated to facilitate easier testing of the connection with the frontend. Extensive testing has been conducted on all the functions of the smart contract to ensure smooth data trasnfer to the frontend, with special consideration given to handling edge cases to prevent any possibility of cheating by users. 
 
 Regarding the frontend, a gameboard has been forked, adapted and connected to the smart contract. 
 
-- [ ]  What percentage of the code is original?
+### 2. What percentage of the code is original?
  
 About 50%, the entire smart contracts code is original. 
 
-- [ ]  What is the purpose of the existing codebase?
+### 3. What is the purpose of the existing codebase?
 
 The purpose of this version is to provide users with complete trust in the game logic since it is contained within a smart contract. The goal is to offer players an entertaining experience without the need to trust a server or a team development. The long-term objective is to use the game's revenue for staking and thus promote the security and decentralization of the blockchain. In its final form, this project aims to be autonomous and uncensorable. 
 
-- [ ]  How many commits?
+### 4. How many commits?
 
 30
 
-- [ ]  How many Lines of code?
+### 5. How many Lines of code?
 
 300 lines for the smart contracts and 300 lines for the front end. 
 
-- [ ]  General assessment of Github repo and degree of executability.
+### 6. General assessment of Github repo and degree of executability.
 
 The repository uses minimal dependencies, making it highly executable. In an environment configured for React and Truffle, the project can be lauched without needing to install additional dependencies. 
 
@@ -58,17 +62,17 @@ Key Criteria:
 - What accelerators and libraries did you use (or identify for future use)
 
 # Judge Criteria #4 : Technical Feasibility
-- [ ]  Is this project technically feasible?
+### 1. Is this project technically feasible?
 
 Yes, it's basically finished.
 
-- [ ]  Do you have a proper understanding of the resources and associated costs required to fully deliver on the vision?
+### 2. Do you have a proper understanding of the resources and associated costs required to fully deliver on the vision?
 
 The project requires very few resources to come to fruition. There are deployment costs to consider, as well as expensesa associated with purchasing a domain name. However, these could be avoided by utilizing a decentralized front-end. Since no back-end or server is used in this solution, there are no costs to anticipate in that regard. 
 
 One potentially costly aspect would be the budget needed for a thorough audit of the contracts. 
 
-- [ ]  What existing work are you able to leverage to bring this product to reality (DeFi composable building blocks, open source code, libraries, SDKs, developer tools, licensed software, etc.)?
+### 3. What existing work are you able to leverage to bring this product to reality (DeFi composable building blocks, open source code, libraries, SDKs, developer tools, licensed software, etc.)?
 
 The major challenge that remains for this version is the management of revenue. As mentioned earlier, the idea is to use this revenue for on-chain staking. One possibility is to consider redistributing the staking rewards to users. 
 
@@ -76,7 +80,7 @@ One option would be to leverage a decentralized liquid staking provider like Lid
 
 Another possibility would be to propose a decentralized version of the front end by utilizing the Blockchain Operating System technology developed by Near Protocol. 
 
-- [ ]  What considerations have been made with regards to security (from a code and management standpoint)?
+### 4. What considerations have been made with regards to security (from a code and management standpoint)?
 
 This version leaves no room for any possibility of cheating. Modifiers are used to control the legitimacy of access to each function, and no arguments or parameters are passed from the front end to the back-end. 
 
