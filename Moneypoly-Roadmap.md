@@ -1,14 +1,15 @@
 # Moneypoly roadmap until ETH Toronto 
-<img width="930" alt="Capture d’écran 2023-04-11 114945" src="https://user-images.githubusercontent.com/126273564/231219052-9eb0d46d-5965-4e05-909a-9b5c10a68e95.png">
+
+<img width="815" alt="2023 avant eth" src="https://github.com/azizove/monopoly/assets/126273564/579cbf72-5382-4264-bf0d-a9fb6b3b7474">
 
 # Moneypoly roadmap after ETH Toronto
 
-<img width="802" alt="Capture d’écran 2023-04-12 110419" src="https://user-images.githubusercontent.com/126273564/231502045-bf208d93-5c32-4044-b960-a3800a940d05.png">
+<img width="650" alt="après ETH" src="https://github.com/azizove/monopoly/assets/126273564/92c2a800-b3b4-430e-8253-c3a6ac2a22a3">
 
 # Short term ideas
 
-<img width="413" alt="Capture d’écran 2023-04-12 110436" src="https://user-images.githubusercontent.com/126273564/231502085-57c150a6-35e2-42de-ae86-797ad87af1b2.png">
+<img width="423" alt="next year" src="https://github.com/azizove/monopoly/assets/126273564/7ae2f292-8b7e-4a8e-a3ae-4ac4531793cd">
 
 # Long term ideas
 
-<img width="459" alt="Capture d’écran 2023-04-12 110450" src="https://user-images.githubusercontent.com/126273564/231502114-0f6a7ef0-0702-4963-b767-f5f00afe2184.png">
+<img width="584" alt="2028 moneypoly" src="https://github.com/azizove/monopoly/assets/126273564/25aa784b-c4f8-48c9-8de1-2310c11535f5">
